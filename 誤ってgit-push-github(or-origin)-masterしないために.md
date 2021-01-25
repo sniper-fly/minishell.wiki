@@ -12,5 +12,5 @@ do
   fi
 done
 ```
-以上のスクリプトを張り付け、chmod 755 pre-pushすれば
+以上のスクリプトを張り付け、chmod 755 pre-pushすれば  
 間違ってmasterにpushしそうなときに警告して止めてくれる。
